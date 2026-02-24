@@ -3,3 +3,5 @@ const playBtnEl = document
   .addEventListener("click", () => {
     console.log("play ball");
   });
+
+  console.log("Interpretor ball")
